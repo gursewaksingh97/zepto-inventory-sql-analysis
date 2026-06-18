@@ -1,4 +1,4 @@
-Zepto Inventory Data Analysis Using SQL
+# Zepto Inventory Data Analysis Using SQL
 Project Overview
 
 This project focuses on analyzing Zepto's inventory dataset using PostgreSQL. The objective is to perform data cleaning, validation, inventory analysis, pricing analysis, discount analysis, and stock management analysis to generate meaningful business insights.
